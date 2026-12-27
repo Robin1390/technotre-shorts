@@ -5,7 +5,7 @@ Robin's choice (27 Dec 2026): every Short looks as professional as his "Train Br
 ## The look
 - Cartoon 3D: stepped shading, bold ink outlines, saturated colours, blue sky, snowy mountains, pines, meadow. Built with `toon/toonkit.js`.
 - The machine is cut open, so the working part is visible. One colour carries the idea (pink = air; choose one for water, oil, current) and is seen moving.
-- Rich close-ups: flanges, bolts, springs, gauges, tubes. No bare boxes and no empty backgrounds. At least 4 different framings, with camera moves, and something moving in every shot.
+- Rich close-ups: flanges, bolts, springs, gauges, tubes. No bare boxes and no empty backgrounds. At least 5 different framings, with camera moves, and something moving in every shot.
 - Hands in yellow sleeves do things to the machine. Golu reacts in 1-3 shots.
 - Captions near the top, 2-5 words, white with the key word yellow, Hinglish in Roman letters, changing with the voice.
 
@@ -27,7 +27,11 @@ Shape: 1) impossible-sounding question or danger, on screen in the first second;
 
 ## Make it
 1. `bash toon/setup.sh`. `toon/horn.js` + `horn.html` is a test scene (train horn) that shows how the kit is used. Start a new scene file for each Short and add new parts to `toonkit.js`.
-2. Length 25-40 seconds. Channel data: 11-21 s clips broke out, 44-95 s ones stayed under about 1.6K, so shorter wins when in doubt.
+2. Length 15-20 seconds, never over 22. Why: Robin reports "stayed to watch" near 65% on all his Shorts, hits included, so the opening alone does not explain a hit. The 744K Short is 11 s and is watched 1.8 times on average. Aim for average percentage viewed above 100%.
+   - One question, one trick, one payoff. Cut the "what if" part when it does not fit. About 35-42 spoken words.
+   - The machine is already moving, and the question is on screen, in the first frame. No greeting, logo or build-up.
+   - A new framing or event every 2-3 seconds, and the best picture in the last third.
+   - The last sentence and last frame run straight into the first, so that a second watch feels natural.
 3. Script: simple spoken Hindi, about 2.2 words a second, every fact checked on the web first. Write it in Devanagari for the voice.
 4. Voice: ElevenLabs, ONE take (generations_count 1), eleven_v4, voice 4aFkTNmCXWi67j9dQQVC (Niraj). Then creative_transcribe_audio once on that node for word times, and time every shot and caption to them. Download the mp3 with curl from elevenlabsusercontent.com. Never generate again to retry. If the voice fails, finish the Short with captions and sound effects only and say so.
 5. Stills first: `cd toon && python3 render.py page.html still 0 1.5 ...`. Check: nothing important cut off or behind a caption, hands touch what they hold, no flicker lines, machine reads at phone size. Fix, then render in two parts: `python3 render.py page.html vid 0 450 a.mp4` and so on. Join with concat `-c copy`.
