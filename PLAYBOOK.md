@@ -22,13 +22,22 @@ Queue, in this order. Take the first one not in log.md, skip one if its facts ca
 9. Escalator: where do the steps go?
 10. Train horn: how is it heard so far away? Scene started in `toon/horn.js`.
 Change the surroundings to suit the machine (sky, kitchen, workshop table, lift shaft), in the same drawing style.
-Shape: 1) impossible-sounding question or danger, on screen in the first second; 2) the simple idea with hands; 3) "but what if...?"; 4) the clever trick; 5) payoff that leads back into the first shot.
+## Script style: "let's build it ourselves" (Robin's choice, 28 Dec 2026, for every video)
+Model: `scripts/drone.md`. Read it aloud before writing. If `scripts/` already has a script for today's topic, use it and change only what a fact check requires.
+- Start with the simplest household version, as an order: "Pehle ek ... lo. Uspe ... laga do. Lo, ban gaya X!" It is built within 5 seconds.
+- Then problem, fix, new problem. Each fix adds exactly one real part of the machine, in the order it is needed (power before movement). 5-7 rounds.
+- Every problem is something seen: it does not move, spins, falls, runs out. Never a lecture. One short reason, in words a child knows.
+- Vary the turns: "But..." only for the first and the last big problem. Between them "Ruko...", "Ab nayi musibat", "Lekin...", or straight into the event.
+- One familiar comparison ("wahi jo aapke phone mein bhi hota hai").
+- One surprise line about 3/4 in, starting "Matlab...": the fact people will repeat to a friend.
+- Ending: "Lo, ab bana asli X!", then one part fails, the first problem comes back, and the last line is the first line again.
+- Spoken Hinglish, short sentences, no jokes about people, no textbook words. 170-210 words, 60-90 seconds.
 
 ## Make it
 1. `bash toon/setup.sh`. `toon/horn.js` + `horn.html` is a test scene (train horn) that shows how the kit is used. Start a new scene file for each Short and add new parts to `toonkit.js`.
 2. Length 60-90 seconds (Robin, 27 Dec 2026: the video must explain the whole flow). `toon/drone.js` is the model: 68 s, 20 shots, a new shot or event every 2-4 seconds.
-   - First frame: the failure is already happening, with 3-5 big words. Robin's 744K Short kept 78% of viewers at the start, his others about 65%. Aim for 75%.
-   - Open with the failure, explain how it works step by step, then come back and explain the failure, and end on a line that runs into the first one.
+   - First frame: the first part is already dropping into place, with 3-5 big words ("DRONE BANATE HAIN"). Robin's 744K Short kept 78% of viewers at the start, his others about 65%. Aim for 75%.
+   - Follow the script style above. Show each part being added on screen as it is named.
 3. Script: simple spoken Hindi, about 2.2 words a second, every fact checked on the web first. Write it in Devanagari for the voice.
 4. Voice: ElevenLabs, ONE take (generations_count 1), eleven_v4, voice 4aFkTNmCXWi67j9dQQVC (Niraj). Its result from creative_get_flow_run_status already holds word times (media, words), so no paid transcription is needed. Time every shot and caption to them. Download the mp3 with curl from elevenlabsusercontent.com. Never generate again to retry. If the voice fails, finish the Short with captions and sound effects only and say so.
 5. Stills first: `cd toon && python3 render.py page.html still 0 1.5 ...`. Check: nothing important cut off or behind a caption, hands touch what they hold, no flicker lines, machine reads at phone size. Fix, then render in two parts: `FPS=24 SPEED=1.08 python3 render.py page.html vid 0 823 a.mp4` and so on, in the background, about 25 minutes for 68 s. Join with concat `-c copy`.
