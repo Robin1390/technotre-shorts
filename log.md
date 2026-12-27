@@ -1,0 +1,5 @@
+# Log
+One line per Short: publish date | YouTube id | title | topic | why chosen | result after 7 days
+
+- 2026-12-27 | oKo1isZruqA | Wind Turbine Brake Failure in a Storm | runaway turbine, Hindi voice, 31 s | copies the 744K hit's subject | pending
+- pending date | WSZdPBV6-xU | Wind Turbine Ice Throw: Why You Should Never Stand Here | ice throw, no voice, 12 s | top search term | pending
