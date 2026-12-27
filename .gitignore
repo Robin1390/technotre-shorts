@@ -20,3 +20,7 @@ real/*.wav
 real/*.mp4
 real/l.txt
 real/tmp_*
+real/*.mp3
+real/*.jpg
+real/*.log
+real/l.txt
