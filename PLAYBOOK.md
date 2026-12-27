@@ -9,20 +9,24 @@ Robin's choice (27 Dec 2026): every Short looks as professional as his "Train Br
 - Hands in yellow sleeves do things to the machine. Golu reacts in 1-3 shots.
 - Captions near the top, 2-5 words, white with the key word yellow, Hinglish in Roman letters, changing with the voice.
 
-## Topics: how everyday machines work, with a twist question
-Trains first (horn, doors, points, pantograph, toilets, wheels on ice), then lift safety brake, pressure cooker whistle, ship anchor, plane toilet, hydraulic crane, escalator, petrol pump auto-stop, wind turbine brake. Not what is in log.md or already on the channel (done: how trains turn, who switches the track, train brake).
-Queue, in this order (skip one if its facts cannot be checked, and remove it here once made):
-1. Train horn: how can a small horn be heard so far away? Air, vibrating plate, bell. Scene started in `toon/horn.js`.
-2. Lift: what if the rope breaks? The safety brake that grips the rails.
-3. Pantograph: how does a train take current from the wire without cutting it?
+## Topics: everyday machines with a surprising inside
+Robin's choice (27 Dec 2026): machines people use or see every day (drone, watch and so on), not only trains. One question per Short, with a "wait, really?" answer. Not what is in log.md or already on the channel (done: how trains turn, who switches the track, train brake).
+Queue, in this order. Take the first one not in log.md, skip one if its facts cannot be checked, and add new ones of the same kind when fewer than 5 are left:
+1. Drone: no steering and no tail, so how does it turn? Four motors, two spinning each way, only their speeds change. Show the air as the moving colour.
+2. Mechanical watch: no battery, so what keeps it running, and what is the tick-tick? Mainspring, gears, escapement.
+3. Lift: what if the rope breaks? The safety brake that grips the rails.
 4. Pressure cooker: why does it whistle instead of bursting?
-5. Plane toilet: where does it all go?
-6. Petrol pump: how does the nozzle know the tank is full?
-7. Escalator: where do the steps go?
+5. Fridge: how does it make cold? It moves heat out.
+6. Lock and key: how does the lock know the right key?
+7. Petrol pump: how does the nozzle know the tank is full?
+8. Ceiling fan or mixer motor: how does current make it spin?
+9. Escalator: where do the steps go?
+10. Train horn: how is it heard so far away? Scene started in `toon/horn.js`.
+Change the surroundings to suit the machine (sky, kitchen, workshop table, lift shaft), in the same drawing style.
 Shape: 1) impossible-sounding question or danger, on screen in the first second; 2) the simple idea with hands; 3) "but what if...?"; 4) the clever trick; 5) payoff that leads back into the first shot.
 
 ## Make it
-1. `bash toon/setup.sh`. `toon/horn.js` + `horn.html` is a finished test scene (train horn): the first video can start from it. Copy it for each new Short and add new parts to `toonkit.js`.
+1. `bash toon/setup.sh`. `toon/horn.js` + `horn.html` is a test scene (train horn) that shows how the kit is used. Start a new scene file for each Short and add new parts to `toonkit.js`.
 2. Length 25-40 seconds. Channel data: 11-21 s clips broke out, 44-95 s ones stayed under about 1.6K, so shorter wins when in doubt.
 3. Script: simple spoken Hindi, about 2.2 words a second, every fact checked on the web first. Write it in Devanagari for the voice.
 4. Voice: ElevenLabs, ONE take (generations_count 1), eleven_v4, voice 4aFkTNmCXWi67j9dQQVC (Niraj). Then creative_transcribe_audio once on that node for word times, and time every shot and caption to them. Download the mp3 with curl from elevenlabsusercontent.com. Never generate again to retry. If the voice fails, finish the Short with captions and sound effects only and say so.
