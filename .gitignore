@@ -8,3 +8,6 @@ toon/tmp_*
 toon/*.wav
 toon/*.mp3
 toon/package*.json
+toon/*.mp4
+toon/*.log
+toon/l.txt

@@ -3,3 +3,4 @@ One line per Short: publish date | YouTube id | title | topic | why chosen | res
 
 - 2026-12-27 | oKo1isZruqA | Wind Turbine Brake Failure in a Storm | runaway turbine, Hindi voice, 31 s | copies the 744K hit's subject | pending
 - pending date | WSZdPBV6-xU | Wind Turbine Ice Throw: Why You Should Never Stand Here | ice throw, no voice, 12 s | top search term | pending
+- not posted yet | - | Drone Bina Steering Ke Kaise Mudta Hai? | drone, Hindi voice, 68 s (videos/drone-short.mp4, toon/drone.js) | everyday machine, opens on a motor failure | made 27 Dec 2026, do not make it again

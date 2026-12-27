@@ -12,7 +12,6 @@ Robin's choice (27 Dec 2026): every Short looks as professional as his "Train Br
 ## Topics: everyday machines with a surprising inside
 Robin's choice (27 Dec 2026): machines people use or see every day (drone, watch and so on), not only trains. One question per Short, with a "wait, really?" answer. Not what is in log.md or already on the channel (done: how trains turn, who switches the track, train brake).
 Queue, in this order. Take the first one not in log.md, skip one if its facts cannot be checked, and add new ones of the same kind when fewer than 5 are left:
-1. Drone: no steering and no tail, so how does it turn? Four motors, two spinning each way, only their speeds change. Show the air as the moving colour.
 2. Mechanical watch: no battery, so what keeps it running, and what is the tick-tick? Mainspring, gears, escapement.
 3. Lift: what if the rope breaks? The safety brake that grips the rails.
 4. Pressure cooker: why does it whistle instead of bursting?
@@ -27,14 +26,12 @@ Shape: 1) impossible-sounding question or danger, on screen in the first second;
 
 ## Make it
 1. `bash toon/setup.sh`. `toon/horn.js` + `horn.html` is a test scene (train horn) that shows how the kit is used. Start a new scene file for each Short and add new parts to `toonkit.js`.
-2. Length 15-20 seconds, never over 22. Why: Robin reports "stayed to watch" near 65% on all his Shorts, hits included, so the opening alone does not explain a hit. The 744K Short is 11 s and is watched 1.8 times on average. Aim for average percentage viewed above 100%.
-   - One question, one trick, one payoff. Cut the "what if" part when it does not fit. About 35-42 spoken words.
-   - The machine is already moving, and the question is on screen, in the first frame. No greeting, logo or build-up.
-   - A new framing or event every 2-3 seconds, and the best picture in the last third.
-   - The last sentence and last frame run straight into the first, so that a second watch feels natural.
+2. Length 60-90 seconds (Robin, 27 Dec 2026: the video must explain the whole flow). `toon/drone.js` is the model: 68 s, 20 shots, a new shot or event every 2-4 seconds.
+   - First frame: the failure is already happening, with 3-5 big words. Robin's 744K Short kept 78% of viewers at the start, his others about 65%. Aim for 75%.
+   - Open with the failure, explain how it works step by step, then come back and explain the failure, and end on a line that runs into the first one.
 3. Script: simple spoken Hindi, about 2.2 words a second, every fact checked on the web first. Write it in Devanagari for the voice.
-4. Voice: ElevenLabs, ONE take (generations_count 1), eleven_v4, voice 4aFkTNmCXWi67j9dQQVC (Niraj). Then creative_transcribe_audio once on that node for word times, and time every shot and caption to them. Download the mp3 with curl from elevenlabsusercontent.com. Never generate again to retry. If the voice fails, finish the Short with captions and sound effects only and say so.
-5. Stills first: `cd toon && python3 render.py page.html still 0 1.5 ...`. Check: nothing important cut off or behind a caption, hands touch what they hold, no flicker lines, machine reads at phone size. Fix, then render in two parts: `python3 render.py page.html vid 0 450 a.mp4` and so on. Join with concat `-c copy`.
+4. Voice: ElevenLabs, ONE take (generations_count 1), eleven_v4, voice 4aFkTNmCXWi67j9dQQVC (Niraj). Its result from creative_get_flow_run_status already holds word times (media, words), so no paid transcription is needed. Time every shot and caption to them. Download the mp3 with curl from elevenlabsusercontent.com. Never generate again to retry. If the voice fails, finish the Short with captions and sound effects only and say so.
+5. Stills first: `cd toon && python3 render.py page.html still 0 1.5 ...`. Check: nothing important cut off or behind a caption, hands touch what they hold, no flicker lines, machine reads at phone size. Fix, then render in two parts: `FPS=24 SPEED=1.08 python3 render.py page.html vid 0 823 a.mp4` and so on, in the background, about 25 minutes for 68 s. Join with concat `-c copy`.
 6. Sound effects with numpy (`sfx.py`, `sfx2.py` show how): one for every visible action. Voice at -15 LUFS on top, effects ducked under it, whole mix -14 LUFS, peak at or below -1.5 dB. File under 90 MB.
 
 ## Rules
