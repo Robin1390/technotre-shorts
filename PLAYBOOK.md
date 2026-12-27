@@ -11,6 +11,14 @@ Robin's choice (27 Dec 2026): every Short looks as professional as his "Train Br
 
 ## Topics: how everyday machines work, with a twist question
 Trains first (horn, doors, points, pantograph, toilets, wheels on ice), then lift safety brake, pressure cooker whistle, ship anchor, plane toilet, hydraulic crane, escalator, petrol pump auto-stop, wind turbine brake. Not what is in log.md or already on the channel (done: how trains turn, who switches the track, train brake).
+Queue, in this order (skip one if its facts cannot be checked, and remove it here once made):
+1. Train horn: how can a small horn be heard so far away? Air, vibrating plate, bell. Scene started in `toon/horn.js`.
+2. Lift: what if the rope breaks? The safety brake that grips the rails.
+3. Pantograph: how does a train take current from the wire without cutting it?
+4. Pressure cooker: why does it whistle instead of bursting?
+5. Plane toilet: where does it all go?
+6. Petrol pump: how does the nozzle know the tank is full?
+7. Escalator: where do the steps go?
 Shape: 1) impossible-sounding question or danger, on screen in the first second; 2) the simple idea with hands; 3) "but what if...?"; 4) the clever trick; 5) payoff that leads back into the first shot.
 
 ## Make it
