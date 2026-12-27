@@ -1,2 +1,10 @@
 node_modules/
 work/
+toon/three.*.js
+toon/BufferGeometryUtils.js
+toon/*.woff2
+toon/still_*.jpg
+toon/tmp_*
+toon/*.wav
+toon/*.mp3
+toon/package*.json
