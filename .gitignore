@@ -11,3 +11,12 @@ toon/package*.json
 toon/*.mp4
 toon/*.log
 toon/l.txt
+real/three.*.js
+real/RoomEnvironment.js
+real/RoundedBoxGeometry.js
+real/*.woff2
+real/still_*.jpg
+real/*.wav
+real/*.mp4
+real/l.txt
+real/tmp_*
