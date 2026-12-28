@@ -1,8 +1,8 @@
 # Realistic look test: watch movement in Blender Cycles. python3 watch_look.py still <frame> | vid <a> <b>
 import bpy,math,sys,os
 from math import sin,cos,pi,radians as rad
-W,H,SPP=int(os.environ.get('W',720)),int(os.environ.get('H',1280)),int(os.environ.get('SPP',32));FPS=24;NF=72
-bpy.ops.wm.read_factory_settings(use_empty=True);S=bpy.context.scene;S.render.engine='CYCLES';cy=S.cycles;cy.device='CPU';cy.samples=SPP;cy.use_adaptive_sampling=True;cy.adaptive_threshold=.04;cy.use_denoising=True;cy.denoiser='OPENIMAGEDENOISE';cy.max_bounces=6;cy.diffuse_bounces=2;cy.glossy_bounces=4;cy.transmission_bounces=4;cy.caustics_reflective=cy.caustics_refractive=False;cy.sample_clamp_indirect=4
+W,H,SPP=int(os.environ.get('W',540)),int(os.environ.get('H',960)),int(os.environ.get('SPP',4));FPS=24;NF=72
+bpy.ops.wm.read_factory_settings(use_empty=True);S=bpy.context.scene;S.render.engine='CYCLES';cy=S.cycles;cy.device='CPU';cy.samples=SPP;cy.use_adaptive_sampling=True;cy.adaptive_threshold=.04;cy.use_denoising=True;cy.denoiser='OPENIMAGEDENOISE';cy.max_bounces=4;cy.diffuse_bounces=2;cy.glossy_bounces=4;cy.transmission_bounces=4;cy.caustics_reflective=cy.caustics_refractive=False;cy.sample_clamp_indirect=4
 S.render.resolution_x,S.render.resolution_y,S.render.resolution_percentage=W,H,100;S.render.fps=FPS;S.frame_start,S.frame_end=0,NF;S.render.use_persistent_data=True;S.render.use_motion_blur=True;S.render.motion_blur_shutter=.45
 S.view_settings.view_transform='AgX'
 try:S.view_settings.look='AgX - Medium High Contrast'
