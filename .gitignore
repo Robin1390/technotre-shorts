@@ -35,3 +35,12 @@ real3d/fr_*/
 real3d/__pycache__/
 real3d/*.mp3
 real3d/v.mp4
+ink/three*.js
+ink/*.woff2
+ink/still_*
+ink/tmp_*
+ink/*.wav
+ink/*.mp3
+ink/[ab].mp4
+ink/l.txt
+ink/*.log
