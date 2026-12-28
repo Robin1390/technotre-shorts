@@ -31,3 +31,5 @@ real3d/*.wav
 real3d/v.mp4
 real3d/watch_look_frame.jpg
 real3d/poppins.ttf
+real3d/fr_*/
+real3d/__pycache__/

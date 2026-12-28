@@ -16,7 +16,7 @@
 Robin's choice (27 Dec 2026): machines people use or see every day (drone, watch and so on), not only trains. One question per Short, with a "wait, really?" answer. Not what is in log.md or already on the channel (done: how trains turn, who switches the track, train brake).
 Queue, in this order. Take the first one not in log.md, skip one if its facts cannot be checked, and add new ones of the same kind when fewer than 5 are left:
 2. Mechanical watch: no battery, so what keeps it running, and what is the tick-tick? Mainspring, gears, escapement.
-3. Lift: what if the rope breaks? The safety brake that grips the rails.
+3. Lift: what if the rope breaks? The safety brake that grips the rails. Start from `real3d/lift_look.py` (3 s sample made for Robin on 28 Dec 2026: shaft, car, ropes, wedge brake, sparks) and `finish_lift.py`.
 4. Pressure cooker: why does it whistle instead of bursting?
 5. Fridge: how does it make cold? It moves heat out.
 6. Lock and key: how does the lock know the right key?
@@ -37,7 +37,7 @@ Model: `scripts/drone_en.md`. Read it aloud before writing. If `scripts/` alread
 - Simple spoken English that a viewer in India follows easily, short sentences, no jokes about people, no textbook words. **150-165 words, 1 minute** (Robin, 28 Dec 2026: the video must be 1 minute; 57-62 seconds is fine). Use 4-5 rounds of problem and fix. Shorten older, longer scripts in `scripts/` to fit.
 
 ## Make it
-1. `bash real3d/setup.sh`. Write one new scene file per Short in `real3d/`, modelled on `watch_look.py` (materials, bevelled outlines, lathe, gears, lights, camera, still and vid modes). Set positions from exact mechanics, and keyframe the motion so motion blur works.
+1. `bash real3d/setup.sh`. Import the shared helpers from `real3d/kit.py` (render settings, materials, boxes, gears outlines, cables, bolts, lights, camera, still and vid modes); `lift_look.py` shows how. Write one new scene file per Short in `real3d/`, modelled on `watch_look.py` (materials, bevelled outlines, lathe, gears, lights, camera, still and vid modes). Set positions from exact mechanics, and keyframe the motion so motion blur works.
 2. Script first (style above), every fact checked on the web.
 3. Voice: ElevenLabs, ONE take (generations_count 1), eleven_v4, voice 4aFkTNmCXWi67j9dQQVC (Niraj), curious and energetic, not childish. Never generate again to retry. If it fails, finish with captions and sound effects only and say so.
 4. Word times: creative_transcribe_audio on the voice's node only if estimate_only shows 0 credits (ask after the voice has finished; before that it shows a price). It lists direction tags as words and drifts by up to 0.4 s, so align the script with the pip package `pocketsphinx` (`set_align_text`, 16 kHz mono) for exact times.
