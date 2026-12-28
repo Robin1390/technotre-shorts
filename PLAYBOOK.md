@@ -44,14 +44,14 @@ Speak to one viewer as "you", as if you are building the machine together in the
 - **Length depends on the topic (Robin, 28 Dec 2026): normally 40-50 seconds (115-145 words, 3-4 links), up to 60 seconds (170 words, 5-6 links) when the machine needs it. Never under 30 or over 60.** When in doubt, go shorter and keep the extra part as a new topic.
 
 ## Make it
-1. `bash ink/setup.sh`. Start a new `ink/<topic>.html` + `ink/<topic>.js` for each Short, modelled on `ink/cooker_test.js` (room, machine, camera path, captions, title letters). `inkkit.js` has the drawing style; `toon/toonkit.js` has shapes to reuse (box, cyl, ball, tube, spring, gearG, cutLathe).
+1. `bash ink/setup.sh`. Start a new `ink/<topic>.html` + `ink/<topic>.js` for each Short, modelled on `ink/cooker_test.js` (room, machine, camera path, captions, title letters). **Full model of a finished Short: `ink/heli.js` (58 s, one flowing camera, moving world, captions from word times with `autoCaps`) and `ink/sfx_heli.py`.** `inkkit.js` has the drawing style; `toon/toonkit.js` has shapes to reuse (box, cyl, ball, tube, spring, gearG, cutLathe).
 2. Script first (style above), every fact checked on the web.
 3. Voice: ElevenLabs, ONE take (generations_count 1), eleven_v4, voice 4aFkTNmCXWi67j9dQQVC (Niraj), prompt tag "[calm, conversational, dry humour]". Never generate again to retry. If it fails, finish with captions and effects only and say so.
 4. Word times: `python3 real3d/align.py voice.mp3 scripts/x.md words.json` (needs pip package pocketsphinx). The finished voice run also lists `media[].words`.
 5. Stills first, one per event: `python3 render.py page.html still 0.4 1.8 ...` in `ink/`. Compare with `ink/reference/`. Check: machine fully in frame, captions not hiding the action, parts touch and fit, nothing too dark or washed out, no two parts sharing one surface (it flickers).
-6. Render in two halves at the same time (`render.py page.html vid 0 720 a.mp4`, `vid 720 1440 b.mp4`), 24 fps. Measured: about 1 second a frame, so 60 s takes about 25 minutes. Join with concat.
+6. Render in two halves at the same time (`render.py page.html vid 0 720 a.mp4`, `vid 720 1440 b.mp4`), 24 fps. Measured: about 1 second a frame, so 60 s takes about 25-30 minutes. Join with concat.
 7. Sound with numpy (`ink/sfx_test.py`): a real sound for every action, light pizzicato-like tune that stops at dramatic moments, voice on top. -14 LUFS, peak at or below -1.5 dB. File under 90 MB.
-8. Lessons: keep something moving in every second; look at a contact sheet of the finished file; check the first and last frame of every cut.
+8. Lessons: join the two halves with `-b:v 10M` (crf gives files over 95 MB); captions must not join two sentences (use `fix` in `autoCaps`); keep trees and clouds out of the camera path; in a close-up of a rotor, film from below the blades; check spin directions and which side lifts; keep something moving in every second; look at a contact sheet of the finished file; check the first and last frame of every cut.
 
 ## Rules
 - No real people, brands, logos, copyrighted characters or music. No gore. Never show a dangerous thing as something to copy.
