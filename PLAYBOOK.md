@@ -12,9 +12,15 @@
 - Slow, smooth camera: macro close-ups, slides, pull-backs. A new framing or event every 2-4 seconds.
 - Captions near the top, 2-5 words, Poppins SemiBold (`real3d/finish.py`), white with the key line in warm gold, soft shadow, changing with the voice.
 
+## Goal: people stay, and people find it in search
+- **Stay:** `engaged_views` / `views` at or above 75% (his 744K Short kept 78% at the start, the others about 65%), and `average_view_percentage` at or above 70%. The first second already shows movement and the machine, the first line is spoken at once, and nothing waits on a still picture.
+- **Search:** most of the channel's recent views came from search. The title starts with the words people type (for example "How a lift brake works"), and the first caption and description use them too.
+- These two targets are starting guesses from little data. Adjust them on Sundays when log.md has at least 5 Shorts with 7 days of data.
+
 ## Topics: everyday machines with a surprising inside
 Robin's choice (27 Dec 2026): machines people use or see every day (drone, watch and so on), not only trains. One question per Short, with a "wait, really?" answer. Not what is in log.md or already on the channel (done: how trains turn, who switches the track, train brake).
-Queue, in this order. Take the first one not in log.md, skip one if its facts cannot be checked, and add new ones of the same kind when fewer than 5 are left:
+Queue, in this order. Every Sunday, re-order it by search interest: what `traffic_source_detail` shows for YT_SEARCH on this channel, and web searches for how people phrase the question. Move up topics with clear demand.
+Queue: Take the first one not in log.md, skip one if its facts cannot be checked, and add new ones of the same kind when fewer than 5 are left:
 2. Mechanical watch: no battery, so what keeps it running, and what is the tick-tick? Mainspring, gears, escapement.
 3. Lift: what if the rope breaks? The safety brake that grips the rails. Start from `real3d/lift_look.py` (3 s sample made for Robin on 28 Dec 2026: shaft, car, ropes, wedge brake, sparks) and `finish_lift.py`.
 4. Pressure cooker: why does it whistle instead of bursting?
@@ -26,7 +32,7 @@ Queue, in this order. Take the first one not in log.md, skip one if its facts ca
 10. Train horn: how is it heard so far away?
 Change the surroundings to suit the machine (kitchen, workshop bench, lift shaft), in the same realistic style.
 ## Script style: "let's build it ourselves" (Robin's choice, 28 Dec 2026, for every video)
-Model: `scripts/drone_en.md`. Read it aloud before writing. If `scripts/` already has a script for today's topic, use it and change only what a fact check requires.
+Model: `scripts/model_1min.md` (159 words). Read it aloud before writing. If `scripts/` already has a script for today's topic, use it and change only what a fact check requires.
 - Start with the simplest household version, as an order: "First, take a ... Stick ... on it. And there's your X!" It is built within 4 seconds.
 - Then problem, fix, new problem. Each fix adds exactly one real part of the machine, in the order it is needed (power before movement). 4-5 rounds.
 - Every problem is something seen: it does not move, spins, falls, runs out. Never a lecture. One short reason, in words a child knows.
@@ -42,7 +48,7 @@ Model: `scripts/drone_en.md`. Read it aloud before writing. If `scripts/` alread
 3. Voice: ElevenLabs, ONE take (generations_count 1), eleven_v4, voice 4aFkTNmCXWi67j9dQQVC (Niraj), curious and energetic, not childish. Never generate again to retry. If it fails, finish with captions and sound effects only and say so.
 4. Word times: creative_transcribe_audio on the voice's node only if estimate_only shows 0 credits (ask after the voice has finished; before that it shows a price). It lists direction tags as words and drifts by up to 0.4 s, so align the script with the pip package `pocketsphinx` (`set_align_text`, 16 kHz mono) for exact times.
 5. Stills first, at least one per shot, at W=540 H=960 SPP=4. Compare them with `real3d/reference/`. Check for floating or crossing parts, blocked subject, cropped machine, plain or empty areas. Fix all before the full render.
-6. Full render, fast setting (Robin's choice, 28 Dec 2026): W=540 H=960 SPP=4 with at most 4 light bounces (`cy.max_bounces=4`), 24 fps. Measured on the watch: 4.2 s a frame, so 60 s (1440 frames) takes about 1 hour 40 minutes. It shimmers a little more on tiny moving parts than 16 samples: avoid very fine texture on moving parts, and give a shot that shimmers visibly SPP=10. Start it in the background with setsid by about 14:00 IST. Finished frames are skipped, so a stopped render continues where it was. If the measured time per frame would end after 17:30 IST, simplify the scene (fewer lights, hidden parts, less glass); keep the 1 minute and the look.
+6. Full render, fast setting (Robin's choice, 28 Dec 2026): W=540 H=960 SPP=4 with at most 4 light bounces (`cy.max_bounces=4`), 24 fps. Measured: 4.2 s a frame on the watch, 5.9 s on the lift, so 60 s (1440 frames) takes 1 hour 40 minutes to 2 hours 25 minutes. It shimmers a little more on tiny moving parts than 16 samples: avoid very fine texture on moving parts, and give a shot that shimmers visibly SPP=10. Start it in the background with setsid by about 13:30 IST. Finished frames are skipped, so a stopped render continues where it was. If the measured time per frame would end after 17:30 IST, simplify the scene (fewer lights, hidden parts, less glass); keep the 1 minute and the look.
 7. Finish with a script like `finish.py`: Lanczos upscale to 1080x1920, light sharpening, captions, sound. Realistic sounds only (metal clicks, whirr, hiss, room tone), quiet under the voice, plus soft low-key music without a cartoon feel. Mix -14 LUFS, peak at or below -1.5 dB. File under 90 MB.
 
 ## Rules
