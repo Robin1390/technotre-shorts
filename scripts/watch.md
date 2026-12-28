@@ -1,8 +1,8 @@
-# Watch (draft, for 28 Dec 2026)
-Pehle ek spring lo. Usko kas ke ghumao, aur upar ek sui laga do. Chhodo... lo, ban gayi ghadi!
-But... sui toh sarr se ghoomi, aur ruk gayi! Spring ne saari taakat ek saath nikaal di.
-Isko rokne wala chahiye. Ek daanton wala pahiya lagao, aur uspe do daant wala lever. Lever rokta hai, chhodta hai. Rokta hai, chhodta hai. Suna? Tick-tick! Yahi hai ghadi ki awaaz.
-Ruko... ye tick kabhi tez, kabhi dheeme! Time galat. Lagao ek chhota pahiya, baal jitni patli spring ke saath. Ye jhoole ki tarah jhoolta hai, aur har jhoole mein barabar time leta hai.
-Ab nayi musibat. Jhoola toh thodi der mein ruk jaata hai! Isliye har tick pe badi spring usko ek halka sa dhakka deti hai. Ab rukta hi nahi!
-Lekin ghanta aur minute kaise dikhaye? Beech mein gear lagao. Minute wali sui ek chakkar, toh ghante wali sirf ek ghar aage. Matlab, is ghadi mein battery hoti hi nahi! Bas ek spring, jo dheere-dheere khul rahi hai.
-Lo, ab bani asli ghadi! But... do din pehni nahi, aur ghadi band? Spring poori khul gayi! Koi baat nahi. Pehle ek spring lo, kas ke ghumao...
+# Watch (English draft, for 28 Dec 2026)
+First, take a spring. Wind it up tight, and stick a hand on top. Let go... and there's your watch!
+But... the hand just whizzed round, and stopped! The spring dumped all its power at once.
+We need something to hold it back. Add a toothed wheel, and a lever with two teeth. The lever stops it, lets it go. Stops it, lets it go. Hear that? Tick-tick! That is the sound of a watch.
+Wait... the tick is fast, then slow! The time is wrong. Add a small wheel, with a spring as thin as a hair. It swings like a playground swing, and each swing takes almost the same time.
+Now, a new problem. A swing dies out after a while! So on every tick, the big spring gives it a tiny push. Now it keeps going!
+But how does it show hours and minutes? Add gears in between. The minute hand goes all the way round, and the hour hand moves just one number. Which means, this watch has no battery at all! Just one spring, slowly unwinding.
+There, now that's a real watch! But... leave it for a couple of days, and it stops? The spring has fully unwound! No problem. First, take a spring, wind it up tight...
