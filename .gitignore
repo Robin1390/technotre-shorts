@@ -24,3 +24,9 @@ real/*.mp3
 real/*.jpg
 real/*.log
 real/l.txt
+real3d/fr/
+real3d/still_*
+real3d/*.log
+real3d/*.wav
+real3d/v.mp4
+real3d/watch_look_frame.jpg
