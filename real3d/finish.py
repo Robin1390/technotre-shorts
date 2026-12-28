@@ -2,7 +2,7 @@
 import cv2,numpy as np,subprocess
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 from scipy.io import wavfile
-W,H=1080,1920;F=ImageFont.truetype('/tmp/pp/p.ttf',84)
+W,H=1080,1920;F=ImageFont.truetype('poppins.ttf',84)
 def text(a):
     im=Image.new('RGBA',(W,H),(0,0,0,0));sh=Image.new('RGBA',(W,H),(0,0,0,0))
     for l,y,c in(('No battery.',215,(255,255,255)),('Just one spring.',318,(255,196,92))):
