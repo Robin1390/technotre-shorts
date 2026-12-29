@@ -13,6 +13,16 @@
 - Captions: 1-2 words at a time, white Poppins ExtraBold with a thick dark outline, a little below the middle (`caption()`), exactly on the voice.
 - No Golu and nothing childish. People only when the story needs them: plain adults with simple faces.
 
+## Detail standard (Robin, 29 Dec 2026: "our videos lack this detail")
+**Match `ink/detail.js` / `ink/ink_detail.mp4`, frames in `ink/reference/detail_frames.jpg`. The look of `jet.js` and `heli.js` is now too plain: do not model new videos on their scenery or people.** Reuse the parts in `ink/detail.js` (houses, windows, balconies, shop, tree, hoist, car body, chassis, engine, gearbox, people). Our own designs only.
+- A real place that fills the frame, no empty hills: a street or workshop with windows, shutters, pipes, wires, signs, paving, stains.
+- The machine from its real parts: panel lines, handles, trims, lamps, bolts, ribs, hoses, wires, belts, seats. Curved bodies are lofted, not stacked boxes; wheel arches are real holes.
+- Adults with real proportions, clothes, hands and faces, doing something useful. No ball heads.
+- Parts are moved by something believable (hoist, chain, jack, hands), not only by flying in.
+- 8-10 different views per video, from the whole street to one gear filling the frame. Stronger, darker colours in the background than in `jet.js`.
+- Before the render, look at one full-size still of each view and ask: what is still one plain colour over a large area? Add real parts there.
+- Drawing time is about the same as `jet.js` (about 2.3 s a frame with two halves running). The extra time goes into building.
+
 ## Goal: people stay, and people find it in search
 - **Stay:** `engaged_views` / `views` at or above 75% (his 744K Short kept 78% at the start, the others about 65%), and `average_view_percentage` at or above 70%. The first second already shows movement and the machine, the first line is spoken at once, and nothing waits on a still picture.
 - **Search:** most of the channel's recent views came from search. The title starts with the words people type (for example "How a lift brake works"), and the first caption and description use them too.
