@@ -21,14 +21,16 @@
 ## Topics: everyday machines with a surprising inside
 Robin's choice (27 Dec 2026): machines people use or see every day (drone, watch and so on), not only trains. One question per Short, with a "wait, really?" answer. Not what is in log.md or already on the channel (done: how trains turn, who switches the track, train brake).
 Queue, in this order. Every Sunday, re-order it by search interest: what `traffic_source_detail` shows for YT_SEARCH on this channel, and web searches for how people phrase the question. Move up topics with clear demand.
-Queue: Take the first one not in log.md, skip one if its facts cannot be checked, and add new ones of the same kind when fewer than 5 are left. The dates are the plan (publish day), made on 29 Dec 2026; if a day is missed, everything moves back by one day:
-1. Fridge: how does it make cold? It moves heat out. (31 Dec)
-2. Lock and key: how does the lock know the right key? (1 Jan)
-3. Petrol pump: how does the nozzle know the tank is full? (2 Jan)
-4. Ceiling fan or mixer motor: how does current make it spin? (3 Jan)
+**Robin, 29 Dec 2026: the pressure cooker was "too simple" to excite people, so the next Shorts show COMPLEX machines with many moving parts.** Every second should have several things turning, sliding or flowing. Prefer a machine that moves through a world (road, sky, water) and give it one big finish. Show one hidden part at giant size. Avoid a single plain object in one room.
+Queue: Take the first one not in log.md, skip one if its facts cannot be checked, and add new ones of the same kind when fewer than 5 are left. The dates are the plan (publish day); if a day is missed, everything moves back by one day:
+1. Automatic gearbox: how does a car change gear by itself? (31 Dec)
+2. Sewing machine: how do two threads make a stitch? (1 Jan)
+3. Car differential: how do two wheels turn at different speeds? (2 Jan)
+4. Washing machine: how does it wash, drain and spin without shaking apart? (3 Jan)
 5. Escalator: where do the steps go? (4 Jan)
-6. Train horn: how is it heard so far away? (5 Jan)
-Done or in log.md: drone, mechanical watch, lift, helicopter (29 Dec), pressure cooker (30 Dec).
+6. Train diesel-electric engine: why does a diesel train need electric motors? (5 Jan)
+Later, only if shown on a much bigger scale: fridge, lock and key, petrol pump, ceiling fan, train horn.
+Done or in log.md: drone, mechanical watch, lift, helicopter (29 Dec), jet engine (30 Dec), pressure cooker (made, not published).
 Change the surroundings to suit the machine (kitchen, workshop bench, lift shaft), in the same illustrated style.
 ## Script style: "if you... but... so you..." (Robin, 28 Dec 2026, evening)
 Speak to one viewer as "you", as if you are building the machine together in the simplest possible way. Calm, clear, dry humour. No "wow", no questions to the audience, no "did you know".
@@ -42,7 +44,7 @@ Speak to one viewer as "you", as if you are building the machine together in the
 - **Length depends on the topic (Robin, 28 Dec 2026): normally 40-50 seconds (115-145 words, 3-4 links), up to 60 seconds (170 words, 5-6 links) when the machine needs it. Never under 30 or over 60.** When in doubt, go shorter and keep the extra part as a new topic.
 
 ## Make it
-1. `bash ink/setup.sh`. Start a new `ink/<topic>.html` + `ink/<topic>.js` for each Short, modelled on `ink/cooker_test.js` (room, machine, camera path, captions, title letters). **Full models of finished Shorts: `ink/cooker.js` (54 s, indoor, one kitchen, cutaway parts, `ink/sfx_cooker.py`) and `ink/heli.js` (58 s, one flowing camera, moving world, captions from word times with `autoCaps`) and `ink/sfx_heli.py`.** `inkkit.js` has the drawing style; `toon/toonkit.js` has shapes to reuse (box, cyl, ball, tube, spring, gearG, cutLathe).
+1. `bash ink/setup.sh`. Start a new `ink/<topic>.html` + `ink/<topic>.js` for each Short, modelled on `ink/cooker_test.js` (room, machine, camera path, captions, title letters). **Full models of finished Shorts: `ink/jet.js` (52 s, the best one: many moving parts, moving world, giant part, cloud that closes the loop, `ink/sfx_jet.py`; about 2.3 s a frame with two halves running, 48 minutes in all), `ink/cooker.js` (54 s, indoor, one kitchen, cutaway parts, `ink/sfx_cooker.py`) and `ink/heli.js` (58 s, one flowing camera, moving world, captions from word times with `autoCaps`) and `ink/sfx_heli.py`.** `inkkit.js` has the drawing style; `toon/toonkit.js` has shapes to reuse (box, cyl, ball, tube, spring, gearG, cutLathe).
 2. Script first (style above), every fact checked on the web.
 3. Voice: ElevenLabs, ONE take (generations_count 1), eleven_v4, voice 4aFkTNmCXWi67j9dQQVC (Niraj), prompt tag "[calm, conversational, dry humour]". Never generate again to retry. If it fails, finish with captions and effects only and say so.
 4. Word times: `python3 real3d/align.py voice.mp3 scripts/x.md words.json` (needs pip package pocketsphinx). The finished voice run also lists `media[].words`.
