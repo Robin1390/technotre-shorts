@@ -14,6 +14,7 @@
 - No Golu and nothing childish. People only when the story needs them: plain adults with simple faces.
 
 ## Detail standard (Robin, 29 Dec 2026: "our videos lack this detail")
+**Newest look, approved by Robin on 30 Dec 2026: `ink/submarine.js` (76 s) and the clip `ink/bus.js`.** Main object about half the frame in wide shots, whole object in view, a busy European street or harbour around it, soft corner shadows (`post.uniforms.ao`), haze in the distance (`haze`, `hz`, `hzc`), calmer colours, close-ups only for 2-4 s. In water scenes the blue plane is drawn after the world and before the main object (`renderOrder` 2 and 5), so the object stays bright. Draw time about 5 s a frame with two halves running: 83 minutes for 76 s.
 **Best finished model: `ink/gearbox.js` (57 s, `ink/sfx_gearbox.py`): car, street, traffic, props on chains, gears that really mesh.** **Match `ink/detail.js` / `ink/ink_detail.mp4`, frames in `ink/reference/detail_frames.jpg`. The look of `jet.js` and `heli.js` is now too plain: do not model new videos on their scenery or people.** Reuse the parts in `ink/detail.js` (houses, windows, balconies, shop, tree, hoist, car body, chassis, engine, gearbox, people). Our own designs only.
 - A real place that fills the frame, no empty hills: a street or workshop with windows, shutters, pipes, wires, signs, paving, stains.
 - The machine from its real parts: panel lines, handles, trims, lamps, bolts, ribs, hoses, wires, belts, seats. Curved bodies are lofted, not stacked boxes; wheel arches are real holes.
@@ -34,14 +35,14 @@ Robin's choice (27 Dec 2026): machines people use or see every day (drone, watch
 Queue, in this order. Every Sunday, re-order it by search interest: what `traffic_source_detail` shows for YT_SEARCH on this channel, and web searches for how people phrase the question. Move up topics with clear demand.
 **Robin, 29 Dec 2026: the pressure cooker was "too simple" to excite people, so the next Shorts show COMPLEX machines with many moving parts.** Every second should have several things turning, sliding or flowing. Prefer a machine that moves through a world (road, sky, water) and give it one big finish. Show one hidden part at giant size. Avoid a single plain object in one room.
 Queue: Take the first one not in log.md, skip one if its facts cannot be checked, and add new ones of the same kind when fewer than 5 are left. The dates are the plan (publish day); if a day is missed, everything moves back by one day:
-1. Sewing machine: how do two threads make a stitch? (31 Dec)
-2. Car differential: how do two wheels turn at different speeds? (1 Jan)
-3. Washing machine: how does it wash, drain and spin without shaking apart? (2 Jan)
-4. Escalator: where do the steps go? (3 Jan)
-5. Train diesel-electric engine: why does a diesel train need electric motors? (4 Jan)
-6. Tower crane: how does it build itself taller? (5 Jan)
+1. Sewing machine: how do two threads make a stitch? (1 Jan)
+2. Car differential: how do two wheels turn at different speeds? (2 Jan)
+3. Washing machine: how does it wash, drain and spin without shaking apart? (3 Jan)
+4. Escalator: where do the steps go? (4 Jan)
+5. Train diesel-electric engine: why does a diesel train need electric motors? (5 Jan)
+6. Tower crane: how does it build itself taller? (6 Jan)
 Later, only if shown on a much bigger scale: fridge, lock and key, petrol pump, ceiling fan, train horn.
-Done or in log.md: drone, mechanical watch, lift, helicopter (28 Dec), jet engine (29 Dec), automatic gearbox (30 Dec), pressure cooker (made, not published).
+Done or in log.md: drone, mechanical watch, lift, helicopter (28 Dec), jet engine (29 Dec), automatic gearbox (30 Dec), submarine (31 Dec), pressure cooker (made, not published).
 Change the surroundings to suit the machine (kitchen, workshop bench, lift shaft), in the same illustrated style.
 ## Script style: "if you... but... so you..." (Robin, 28 Dec 2026, evening)
 Speak to one viewer as "you", as if you are building the machine together in the simplest possible way. Calm, clear, dry humour. No "wow", no questions to the audience, no "did you know".
