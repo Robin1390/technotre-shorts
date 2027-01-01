@@ -1,4 +1,15 @@
-# Playbook: one Short a day, illustrated 3D
+# Playbook: one Short a day
+
+**FIVE TEST SHORTS, 2-6 Jan 2027 (Robin said yes on 1 Jan 2027). For these five this section wins over everything below.** Why: about half the viewers swipe away at the start (engaged_views / views 44-56%), and the drone Short, which grows from a plank to a real machine, did best on Instagram.
+1. Hindi (spoken Hinglish) voice, captions, labels, title and description. Write the voice prompt in Devanagari (eleven_v4, Niraj), captions in Roman letters. "Pehle ek ... lo" opening, then "Lekin ..." / "Toh ...". ink/sewing_hindi.js and scripts/sewing_machine_hindi.md show the method, scribe gives the word times (creative_transcribe_audio on the same flow).
+2. Something flies, breaks, bursts or shoots off in the FIRST SECOND, and the silly version "works" by second 3. No hand slowly bringing a part.
+3. Start with a small thing from an Indian home, end with something huge. Every fix makes the machine visibly bigger, and the place changes too (table -> yard -> city / sky / space). Never stay in one room.
+4. At least 3 big checked numbers on screen, counting up, in large letters with the unit.
+5. Shock title ("X se Y!" or "X nahi hota!"), at most 70 characters, one or two emoji. The video must show what it says.
+6. One short follow request in the middle, right before the biggest jump, at most 2 seconds.
+7. Ending: the small object beside the giant machine ("same principle"), then straight into line 1.
+8. More realistic look, no ink lines, no brush paint: real metal, glass, fire, smoke and light, cut-open walls, soft depth, thin label lines. three.js with standard or physical materials and an environment light, or Blender (real3d/kit.py) if the full render stays under 2.5 hours. Our own designs: never copy another creator's scenes, lines, rocket or name.
+After the fifth has 7 days of data, compare these five with the older ones and ask Robin which look and language to keep.
 
 **Style: ILLUSTRATED 3D (Robin, 28 Dec 2026, evening).** He sent a Short whose animation and script style he wants for every video. Our own sample of it: `ink/cooker_style_sample.mp4`, frames in `ink/reference/`. This replaces the realistic look (`real3d/`) and the old cartoon look (`toon/`). Take the style only: never copy that creator's script lines, jokes, machine designs, people, handle or name plates.
 
@@ -34,13 +45,14 @@
 Robin's choice (27 Dec 2026): machines people use or see every day (drone, watch and so on), not only trains. One question per Short, with a "wait, really?" answer. Not what is in log.md or already on the channel (done: how trains turn, who switches the track, train brake).
 Queue, in this order. Every Sunday, re-order it by search interest: what `traffic_source_detail` shows for YT_SEARCH on this channel, and web searches for how people phrase the question. Move up topics with clear demand.
 **Robin, 29 Dec 2026: the pressure cooker was "too simple" to excite people, so the next Shorts show COMPLEX machines with many moving parts.** Every second should have several things turning, sliding or flowing. Prefer a machine that moves through a world (road, sky, water) and give it one big finish. Show one hidden part at giant size. Avoid a single plain object in one room.
-Queue: Take the first one not in log.md, skip one if its facts cannot be checked, and add new ones of the same kind when fewer than 5 are left. The dates are the plan (publish day); if a day is missed, everything moves back by one day:
-1. Sewing machine: how do two threads make a stitch? (31 Dec)
-2. Car differential: how do two wheels turn at different speeds? (1 Jan)
-3. Washing machine: how does it wash, drain and spin without shaking apart? (2 Jan)
-4. Escalator: where do the steps go? (3 Jan)
-5. Train diesel-electric engine: why does a diesel train need electric motors? (4 Jan)
-6. Tower crane: how does it build itself taller? (5 Jan)
+Queue: take the first one not in log.md; skip one if its facts cannot be checked; keep at least 5. If a day is missed, everything moves back by one day. The first five are the test Shorts (see the top) and keep this order:
+1. Two magnets -> a 600 km/h maglev train (2 Jan). Title idea: "Do Magnet Se 600 km/h Ki Train! 😳🚄"
+2. Pressure cooker -> a nuclear power plant: steam from the whistle turns a fan, the fan makes electricity (3 Jan). Title idea: "Pressure Cooker Se Poore Sheher Ki Bijli! 😳"
+3. Two syringes -> a giant digger: how hydraulics multiply force; no brand names (4 Jan). Title idea: "Do Syringe Se Banao Khudai Machine! 😳"
+4. An umbrella -> a landing on Mars (5 Jan). Title idea: "Chhaate Se Mars Par Landing! 😳🪂"
+5. A paper plane -> a passenger jet (6 Jan). Title idea: "Kaagaz Ke Jahaz Se 900 km/h! 😳✈️"
+After that: train toilet (hole in the floor -> bio-toilet), plane toilet (vacuum flush), diesel train (the engine does not turn the wheels), UPI payment, robot vacuum, washing machine, tower crane, car differential.
+Done on Instagram by Robin, do not repeat: escalator, petrol pump nozzle.
 Later, only if shown on a much bigger scale: fridge, lock and key, petrol pump, ceiling fan, train horn.
 Done or in log.md: drone, mechanical watch, lift, helicopter (28 Dec), jet engine (29 Dec), automatic gearbox (30 Dec), submarine (30 Dec), pressure cooker (made, not published).
 Change the surroundings to suit the machine (kitchen, workshop bench, lift shaft), in the same illustrated style.
