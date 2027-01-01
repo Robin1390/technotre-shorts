@@ -8,7 +8,9 @@
 5. Shock title ("X se Y!" or "X nahi hota!"), at most 70 characters, one or two emoji. The video must show what it says.
 6. One short follow request in the middle, right before the biggest jump, at most 2 seconds.
 7. Ending: the small object beside the giant machine ("same principle"), then straight into line 1.
-8. More realistic look, no ink lines, no brush paint: real metal, glass, fire, smoke and light, cut-open walls, soft depth, thin label lines. three.js with standard or physical materials and an environment light, or Blender (real3d/kit.py) if the full render stays under 2.5 hours. Our own designs: never copy another creator's scenes, lines, rocket or name.
+   Best example so far: the FOLLOW button is the start button of the train (ink/maglev.js, 32-38 s). Make following part of the story every time, never an advert beside it.
+8. **Model to build on: `ink/maglev.js` with `ink/realkit.js`** (physical materials, depth of field, motion blur for the moving world, smoke, sparks; `bash ink/setup_maglev.sh`; about 2 s a frame with two halves running, 41 minutes for 55 s). Check full frames for things that pass right in front of the camera.
+   More realistic look, no ink lines, no brush paint: real metal, glass, fire, smoke and light, cut-open walls, soft depth, thin label lines. three.js with standard or physical materials and an environment light, or Blender (real3d/kit.py) if the full render stays under 2.5 hours. Our own designs: never copy another creator's scenes, lines, rocket or name.
 After the fifth has 7 days of data, compare these five with the older ones and ask Robin which look and language to keep.
 
 **Style: ILLUSTRATED 3D (Robin, 28 Dec 2026, evening).** He sent a Short whose animation and script style he wants for every video. Our own sample of it: `ink/cooker_style_sample.mp4`, frames in `ink/reference/`. This replaces the realistic look (`real3d/`) and the old cartoon look (`toon/`). Take the style only: never copy that creator's script lines, jokes, machine designs, people, handle or name plates.
