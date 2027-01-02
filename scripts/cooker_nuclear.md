@@ -28,3 +28,12 @@ Itna bada plant, aur kaam wahi: paani ubaalo, pankha ghumao. Yakeen nahi? Toh...
 - Simplified: a real reactor starts slowly, with no single button.
 - Steam turns the turbine generator: https://www.nrc.gov/reactors/power/pwrs ; a moving magnetic field in wire coils makes the current: https://en.wikipedia.org/wiki/Electric_generator
 - On screen in the first 2 s: "Ghar par mat karna!" The lid blast is staged, never shown as a how-to.
+
+## STORY VERSION (2 Jan, draft, waiting for Robin): the last ball and the power cut
+Aakhri ball, chhe run chahiye... aur light gayi! Tabhi Sharma ji ke kitchen mein... dhadaam! Seeti jam thi, dhakkan chhat mein!
+Sharma ji bole: itni taaqat? Toh bhaap se pankha ghumaya, pankhe se magnet, taambe ki coil ke andar... bulb jal gaya!
+Lekin TV toh chala hi nahi! Aur ab poora mohalla plug lekar khada hai. Toh cooker ko building jitna bada kiya.
+Lekin ab ye roz saat hazaar ton koyla kha raha hai! Toh scientist aaye, aur laaye ek chhoti si goli. Uranium! Ek goli... ek ton koyle ke barabar!
+Lekin andar ka paani radioactive hai! Toh use pipe mein band kiya. Teen sau degree, phir bhi ubalta nahi, dabaav hi itna hai! Ye bas saaf paani ko garam karta hai, aur uski bhaap pankha ghumati hai.
+Ab bas start button dabana hai. Kaunsa? TechnoTre ka follow button! Dabaya?
+Ek hazaar megawatt! Poora sheher jagmag! TV chalu... bowler bhaaga... aur...
